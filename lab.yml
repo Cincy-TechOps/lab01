@@ -1,9 +1,14 @@
-lab_id: lab-XX
-title: Untitled Lab
-status: planning
+lab_id: lab-01
+title: lan-games
+status: deployed & implemented
 course: IT1080C
-owners: []
+owners:
+  - Tyler Dalton
 
 equipment:
-  required: []
+  required: 
+    - Cisco Switches
+    - Student Endpoints
+    - Raspberry Pi's w/ lan-games
+    - Ethernet cables
   optional: []
