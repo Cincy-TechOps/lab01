@@ -1,14 +1,14 @@
-# Lab XX — Untitled Lab
+# Lab 01 — lan-games
 
 > Replace every placeholder before the lab is considered ready.
 
 ## Purpose
 
-Briefly explain what students will do and learn.
+Lab 01 introduces students to the physical networking landscape. IPv4 addressing and basic connectivity troubleshooting will be covered in this lab using real networking equipment brought into the classroom via the deployment bags.
 
 ## Status
 
-Planning
+Deployed & Implemented
 
 ## Documentation
 
@@ -19,13 +19,3 @@ Planning
 - [Validation](docs/validation.md)
 - [Rationale](docs/rationale.md)
 - [Runbooks](runbooks/README.md)
-
-## Configuration
-
-Sanitized configuration templates belong in [`configs/`](configs/README.md).
-
-Never commit passwords, password hashes, private keys, tokens, raw device backups, or actual authorized-device MAC addresses.
-
-## Inventory
-
-List required equipment in `lab.yml`. The authoritative device records remain in the private inventory repository.
